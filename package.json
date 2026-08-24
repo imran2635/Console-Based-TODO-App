@@ -1,0 +1,16 @@
+{
+  "name": "todo-console-app",
+  "version": "1.0.0",
+  "description": "Console-based Todo application with Node.js and MySQL",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "mysql2": "^3.9.7",
+    "readline-sync": "^1.4.10",
+    "validator": "^13.12.0"
+  }
+}
